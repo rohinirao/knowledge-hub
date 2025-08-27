@@ -1,0 +1,57 @@
+site_name: Knowledge Hub
+theme:
+  name: material
+  features:
+    - navigation.expand
+    - navigation.sections
+    - navigation.tabs
+    - search.suggest
+    - search.highlight
+    - toc.integrate
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: default
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+nav:
+  - Home: index.md
+  - Ruby:
+      - Basics: ruby/basics.md
+      - MetaProgramming: ruby/metaprogramming.md
+      - Blocks-Procs-Lambdas: ruby/blocks-procs-lambdas.md
+      - Object-Model-&-Inheritance-Chain: ruby/object-model-&-Inheritance-chain.md
+      - OOP: ruby/oop.md
+      - Gems: ruby/gems.md
+      - Q&A: ruby/Q&S.md
+  - Rails:
+      - Active Record: rails/active_record.md
+      - Caching: rails/caching.md
+      - RSpec: rails/rspec.md
+      - Controllers: rails/controllers.md
+      - Models: rails/models.md
+      - Views: rails/views.md
+      - OOP in Rails: rails/oops_in_rails.md
+      - API: rails/api.md
+      - Action Cable: rails/action_cable.md
+      - Active Job & Background Jobs: rails/active_job.md
+  - JavaScript:
+      - Basics: javascript/basics.md
+      - Advanced: javascript/advanced.md
+  - HTML:
+      - Basics: html/basics.md
+  - CSS:
+      - Basics: css/basics.md
+  - Cheatsheets:
+      - Ruby: cheatsheets/ruby_cheatsheet.md
+      - Rails: cheatsheets/rails_cheatsheet.md
+      - JavaScript: cheatsheets/js_cheatsheet.md
+      - HTML & CSS: cheatsheets/html_css_cheatsheet.md
