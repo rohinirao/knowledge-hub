@@ -1,0 +1,1875 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../object-model-%26-Inheritance-chain/">
+      
+      
+        <link rel="next" href="../../rails/basics/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Q&A - Knowledge Hub</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#core-ruby-oop" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Knowledge Hub" class="md-header__button md-logo" aria-label="Knowledge Hub" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Knowledge Hub
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Q&A
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../basics/" class="md-tabs__link">
+          
+  
+  
+  Ruby
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../rails/basics/" class="md-tabs__link">
+          
+  
+  
+  Rails
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../javascript/basics.md" class="md-tabs__link">
+          
+  
+  
+  JavaScript
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../html/basics.md" class="md-tabs__link">
+          
+  
+  
+  HTML
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../css/basics.md" class="md-tabs__link">
+          
+  
+  
+  CSS
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../cheatsheets/ruby_cheatsheet.md" class="md-tabs__link">
+          
+  
+  
+  Cheatsheets
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Knowledge Hub" class="md-nav__button md-logo" aria-label="Knowledge Hub" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Knowledge Hub
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Ruby
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Ruby
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metaprogramming/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    MetaProgramming
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../blocks-procs-lambdas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Blocks-Procs-Lambdas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../object-model-%26-Inheritance-chain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Object-Model-&-Inheritance-Chain
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oop.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    OOP
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gems.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gems
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Q&A
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Q&A
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#core-ruby-oop" class="md-nav__link">
+    <span class="md-ellipsis">
+      Core Ruby &amp; OOP
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#blocks-procs-and-lambdas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Blocks, Procs, and Lambdas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metaprogramming" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metaprogramming
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Metaprogramming">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#memory-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Memory &amp; Performance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enumerables-iteration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Enumerables &amp; Iteration
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#equality-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Equality &amp; Comparison
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#error-handling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Error Handling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Error Handling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modern-ruby-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modern Ruby Features
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#miscellaneous" class="md-nav__link">
+    <span class="md-ellipsis">
+      Miscellaneous
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ruby-fundamentals-syntax" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ruby Fundamentals &amp; Syntax
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#variables-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variables &amp; Scope
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#methods-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      Methods &amp; Parameters
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metaprogramming-reflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metaprogramming &amp; Reflection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concurrency-threads" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concurrency &amp; Threads
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#file-io" class="md-nav__link">
+    <span class="md-ellipsis">
+      File &amp; IO
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced-edge-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advanced &amp; Edge Cases
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Rails
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Rails
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/cache/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Caching
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/concerns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Concerns
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/decorator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Decorators
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/enums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Enums
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/db_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Database Indexes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/joins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ActiveRecord JOINS
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/nginx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    NGINX
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/proc_lambda/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Proc and Lambda
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/query/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ActiveRecord Query
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rails/server-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Web Servers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    JavaScript
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            JavaScript
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../javascript/basics.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../javascript/advanced.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Advanced
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    HTML
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            HTML
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../html/basics.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    CSS
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            CSS
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../css/basics.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Cheatsheets
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Cheatsheets
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/ruby_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ruby
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/rails_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rails
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/js_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    JavaScript
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/html_css_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    HTML & CSS
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h2 id="core-ruby-oop"><strong> Core Ruby &amp; OOP </strong></h2>
+<ol>
+<li>
+<p><strong>Q:</strong> In Ruby, what is everything derived from?<br> <strong>A:</strong> Everything is an object, and all classes inherit from BasicObject.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Difference between Class and Module?<br>
+    <strong>A:</strong> A class can be instantiated and can inherit from one superclass; a module cannot
+    be instantiated and is used for mixins/namespacing.</p>
+</li>
+<li><strong>Q:</strong> What’s the difference between include and extend?<br>
+    <strong>A:</strong> include adds module methods as instance methods; extend adds them as
+    class methods.</li>
+<li><strong>Q:</strong> How does prepend differ from include?<br>
+    <strong>A:</strong> prepend inserts the module before the class in the method lookup chain, so its
+    methods override the class’s.</li>
+<li><strong>Q:</strong> How do you define class-level variables and methods?<br>
+    <strong>A:</strong> Class variable: @@var; Class method: def self.method_name.</li>
+<li><strong>Q:</strong> Difference between private, protected, and public?<br>
+    <strong>A:</strong> public – callable from anywhere; protected – callable only by instances of
+    the same class hierarchy; private – callable only within the defining object without
+    an explicit receiver.</li>
+<li><strong>Q:</strong> Can constants be changed in Ruby?<br>
+    <strong>A:</strong> Yes, but Ruby will give a warning; constants are not strictly immutable.</li>
+<li><strong>Q:</strong> How can you freeze an object?<br>
+    <strong>A:</strong> Use obj.freeze; prevents modification of the object (but not necessarily its
+    contents if mutable).</li>
+<li><strong>Q:</strong> What’s the difference between a shallow and deep copy in Ruby?<br>
+    <strong>A:</strong> dup/clone perform shallow copies; deep copies require manual duplication of
+    nested objects.</li>
+<li><strong>Q:</strong> How do singleton methods work?<br>
+    <strong>A:</strong> Methods defined only for a single object’s eigenclass, e.g.,
+    obj = "Hi"
+   def obj.shout; upcase; end</li>
+</ol>
+<h2 id="blocks-procs-and-lambdas"><strong> Blocks, Procs, and Lambdas </strong></h2>
+<ol>
+<li><strong>Q:</strong> Difference between block, proc, and lambda?<br>
+    <strong>A:</strong> Block – anonymous chunk of code; Proc – object form of block, loose argument
+    checking; Lambda – strict argument checking, different return behavior.</li>
+<li><strong>Q:</strong> How to check if a method received a block?<br>
+    <strong>A:</strong> block_given?</li>
+<li><strong>Q:</strong> How do you convert a block to a proc?<br>
+    <strong>A:</strong> Using &amp;block.</li>
+<li><strong>Q:</strong> What’s the return behavior difference between Proc and Lambda?
+    <strong>A:</strong> lambda returns to the calling method; proc returns from the enclosing scope.</li>
+<li><strong>Q:</strong> How to pass a method as a block?<br>
+    <strong>A:</strong> &amp;method(:method_name).</li>
+</ol>
+<h1 id="metaprogramming"><strong>  Metaprogramming </strong></h1>
+<ol>
+<li><strong>Q:</strong> What does method_missing do?<br>
+    <strong>A:</strong> Catches calls to undefined methods; often used for dynamic behavior.</li>
+<li><strong>Q:</strong> Why should respond_to_missing?<br> be used with method_missing?<br>
+    <strong>A:</strong> To ensure respond_to? works correctly for dynamically handled methods.</li>
+<li><strong>Q:</strong> How do you dynamically define methods?<br>
+    <strong>A:</strong> define_method(:name) { ... }.</li>
+<li>
+<p><strong>Q:</strong> What’s send vs public_send?<br>
+    <strong>A:</strong> send calls methods regardless of visibility; public_send only calls public
+    methods.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What’s an open class in Ruby?<br>
+    <strong>A:</strong> The ability to reopen and modify existing classes at runtime.</p>
+</li>
+<li><strong>Q:</strong> What’s the difference between class_eval and instance_eval?<br>
+    <strong>A:</strong> class_eval evaluates code in class context (adds instance methods);
+    instance_eval changes self to a specific object (adds singleton methods).</li>
+<li><strong>Q:</strong> How do you list all methods of an object?<br>
+    <strong>A:</strong> obj.methods (or public_methods, etc.).</li>
+</ol>
+<h2 id="memory-performance"><strong> Memory &amp; Performance </strong></h2>
+<ol>
+<li><strong>Q:</strong> Difference between Symbols and Strings?<br>
+    <strong>A:</strong> Symbols are immutable and reused; Strings are mutable and allocated anew
+    unless frozen.</li>
+<li><strong>Q:</strong> How to reduce memory usage when creating many identical strings?<br>
+    <strong>A:</strong> Use symbols or frozen strings ("abc".freeze).</li>
+<li><strong>Q:</strong> What’s Ruby’s garbage collector?<br>
+    <strong>A:</strong> A mark-and-sweep GC with generational support (in MRI).</li>
+<li><strong>Q:</strong> How to measure memory allocation in Ruby?<br>
+    <strong>A:</strong> Use ObjectSpace or gems like memory_profiler.</li>
+<li><strong>Q:</strong> How to implement lazy iteration?<br>
+    <strong>A:</strong> Use Enumerator::Lazy.</li>
+</ol>
+<h2 id="enumerables-iteration"><strong> Enumerables &amp; Iteration </strong></h2>
+<ol>
+<li><strong>Q:</strong> How to make a class Enumerable?<br>
+    <strong>A:</strong> Include Enumerable and define each.</li>
+<li>
+<p><strong>Q:</strong> Difference between map and each?<br>
+    <strong>A:</strong> map returns a new array; each returns the original object.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What’s the difference between select and reject?<br>
+    <strong>A:</strong> select keeps truthy matches; reject removes truthy matches.</p>
+</li>
+<li><strong>Q:</strong> What are bang methods?<br>
+    <strong>A:</strong> Methods that mutate in place (map!, sort!) and often return nil if no change.</li>
+<li><strong>Q:</strong> How to chain infinite sequences?<br>
+    <strong>A:</strong> Use Enumerator or lazy enumerators.</li>
+</ol>
+<h2 id="equality-comparison"><strong> Equality &amp; Comparison </strong></h2>
+<ol>
+<li><strong>Q:</strong> Difference between ==, eql?, and equal??<br>
+    <strong>A:</strong> == – value equality; eql? – value and type; equal? – object identity.</li>
+<li><strong>Q:</strong> How to define custom equality?<br>
+    <strong>A:</strong> Override == and eql?, and also hash for hash-based collections.</li>
+<li><strong>Q:</strong> What’s the &lt;=&gt; operator?<br>
+    <strong>A:</strong> Spaceship operator for comparison; returns -1, 0, 1; used by Comparable.</li>
+<li><strong>Q:</strong> How to sort custom objects?<br>
+    <strong>A:</strong> Implement &lt;=&gt; or provide a block to sort_by.</li>
+</ol>
+<h1 id="error-handling"><strong> Error Handling </strong></h1>
+<ol>
+<li><strong>Q:</strong> Difference between raise and fail?<br>
+    <strong>A:</strong> Functionally the same, but fail is preferred for exceptions inside rescue
+    clauses.</li>
+<li><strong>Q:</strong> How to define a custom exception?<br>
+    <strong>A:</strong> Subclass StandardError.</li>
+<li>
+<p><strong>Q:</strong> When does ensure run?<br>
+    <strong>A:</strong> Always, regardless of exceptions.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What’s the difference between rescuing Exception vs StandardError?<br>
+    <strong>A:</strong> Exception catches all errors, including system exit signals; StandardError
+    catches typical application errors.</p>
+</li>
+</ol>
+<h2 id="modern-ruby-features"><strong> Modern Ruby Features </strong></h2>
+<ol>
+<li><strong>Q:</strong> What is pattern matching in Ruby?<br>
+    <strong>A:</strong> Structured data matching with case/in.</li>
+<li><strong>Q:</strong> What are numbered block parameters?<br>
+    <strong>A:</strong> _1, _2, etc., available when a block has no explicit parameters.</li>
+<li><strong>Q:</strong> What is an endless method definition?<br>
+    <strong>A:</strong> def double(x) = x * 2.</li>
+<li><strong>Q:</strong> What are Ractors?<br>
+    <strong>A:</strong> Ruby’s actor-model concurrency for parallel execution.</li>
+<li><strong>Q:</strong> What’s the Fiber scheduler?<br>
+    <strong>A:</strong> An async I/O framework hook for cooperative concurrency.</li>
+</ol>
+<h2 id="miscellaneous"><strong>  Miscellaneous </strong></h2>
+<ol>
+<li><strong>Q:</strong> How to introspect a class’s ancestors?<br>
+    <strong>A:</strong> ClassName.ancestors.</li>
+<li><strong>Q:</strong> How to check method lookup path?<br>
+    <strong>A:</strong> obj.singleton_class.ancestors or obj.class.ancestors.</li>
+<li><strong>Q:</strong> What’s the default value of an uninitialized instance variable?<br>
+    <strong>A:</strong> nil.</li>
+<li><strong>Q:</strong> How does autoload work?<br>
+    <strong>A:</strong> Loads a constant from a file only when it’s first referenced.</li>
+<li><strong>Q:</strong> How does require differ from load?<br>
+    <strong>A:</strong> require loads once and caches; load reloads every time.</li>
+</ol>
+<h2 id="ruby-fundamentals-syntax"><strong> Ruby Fundamentals &amp; Syntax </strong></h2>
+<ol>
+<li><strong>Q:</strong> What is the difference between load, require, and require_relative?<br>
+    <strong>A:</strong> load runs a file every time; require runs it once and caches;
+    require_relative loads relative to the current file’s directory.</li>
+<li><strong>Q:</strong> How do you alias a method in Ruby?<br>
+    <strong>A:</strong> Using alias or alias_method.</li>
+<li><strong>Q:</strong> What does undef do in Ruby?<br>
+    <strong>A:</strong> Removes a method definition from a class/module.
+54.<strong>Q:</strong> How can you reopen a core class to add functionality?<br>
+  <strong>A:</strong> By simply re-defining it:</li>
+</ol>
+<p>class String; def shout; upcase + "!"; end; end
+55. <strong>Q:</strong> What’s the difference between %w and %W?<br>
+  <strong>A:</strong> %w creates an array of strings without interpolation; %W allows interpolation.
+56. <strong>Q:</strong> What is %i and %I in Ruby?<br>
+  <strong>A:</strong> %i creates an array of symbols without interpolation; %I allows interpolation.
+57. <strong>Q:</strong> What’s the difference between ?a and "a"?<br>
+  <strong>A:</strong> ?a returns a single-character string in Ruby 2+, previously it returned the
+  character’s ASCII code in Ruby 1.8.
+58. <strong>Q:</strong> How do you create a heredoc string?<br>
+  <strong>A:</strong>
+  str = &lt;&lt;~TEXT
+  This is a
+  multi-line string
+  TEXT
+59. <strong>Q:</strong> What’s the difference between single and double quotes in Ruby?<br>
+  <strong>A:</strong> Double quotes support string interpolation and escape sequences; single quotes
+don’t.
+60. <strong>Q:</strong> How do you convert a string to a symbol and vice versa?<br>
+    <strong>A:</strong> "abc".to_sym and :abc.to_s.</p>
+<h1 id="variables-scope"><strong> Variables &amp; Scope </strong></h1>
+<ol>
+<li><strong>Q:</strong> What are Ruby variable types by prefix?<br>
+    <strong>A:</strong> $ – global, @ – instance, @@ – class, no prefix – local.</li>
+<li><strong>Q:</strong> What is a constant lookup path in Ruby?<br>
+    <strong>A:</strong> Ruby searches in the current scope, then enclosing modules/classes, then
+    top-level Object.</li>
+<li><strong>Q:</strong> What is lexical scope in Ruby?<br>
+    <strong>A:</strong> Variables are resolved based on where code is defined, not where it’s called.</li>
+<li><strong>Q:</strong> What does self refer to in different contexts?<br>
+    <strong>A:</strong> In an instance method – the instance; in a class method – the class; in the
+    top-level – main.</li>
+<li><strong>Q:</strong> How do you make a constant private?<br>
+    <strong>A:</strong> Use private_constant :CONST_NAME.</li>
+</ol>
+<h1 id="methods-parameters"><strong> Methods &amp; Parameters </strong></h1>
+<ol>
+<li><strong>Q:</strong> What is method overloading in Ruby?<br>
+    <strong>A:</strong> Ruby doesn’t support traditional overloading; you can use optional arguments or
+    variable arguments (<em>args, </em>*kwargs).</li>
+<li><strong>Q:</strong> How do keyword arguments work in Ruby 3?<br>
+    <strong>A:</strong> They are fully separated from positional arguments.</li>
+<li><strong>Q:</strong> What’s the splat operator * used for in method definitions?<br>
+    <strong>A:</strong> To gather multiple arguments into an array.</li>
+<li><strong>Q:</strong> What’s the double-splat ** operator?<br>
+    <strong>A:</strong> Gathers keyword arguments into a hash.</li>
+<li><strong>Q:</strong> How do you define default arguments?<br>
+    <strong>A:</strong> def greet(name = "Guest").</li>
+</ol>
+<h1 id="metaprogramming-reflection"><strong> Metaprogramming &amp; Reflection </strong></h1>
+<ol>
+<li><strong>Q:</strong> What is binding in Ruby?<br>
+    <strong>A:</strong> Captures the execution context (variables, self) for evaluation later.</li>
+<li><strong>Q:</strong> How to evaluate Ruby code dynamically?<br>
+    <strong>A:</strong> Using eval (unsafe for untrusted input).</li>
+<li><strong>Q:</strong> What’s const_get and const_set?<br>
+    <strong>A:</strong> Retrieve or set a constant by name dynamically.</li>
+<li><strong>Q:</strong> How do you check if a class includes a module?<br>
+    <strong>A:</strong> ClassName.include?(ModuleName).</li>
+<li><strong>Q:</strong> What’s the difference between ancestors and included_modules?<br>
+    <strong>A:</strong> ancestors includes the class itself; included_modules doesn’t.</li>
+<li><strong>Q:</strong> How to hook into object creation?<br>
+    <strong>A:</strong> Override initialize or define self.new.</li>
+<li><strong>Q:</strong> What is method(:name) used for?<br>
+    <strong>A:</strong> Returns a Method object for later invocation.</li>
+<li><strong>Q:</strong> How do refinements work in Ruby?<br>
+    <strong>A:</strong> Temporary, scoped modifications to classes via using.</li>
+<li><strong>Q:</strong> How to hook into method calls for logging/debugging?<br>
+    <strong>A:</strong> Use TracePoint or override methods.</li>
+<li><strong>Q:</strong> How do you make methods undefined?<br>
+    <strong>A:</strong> Use remove_method or undef_method.</li>
+</ol>
+<h1 id="concurrency-threads"><strong> Concurrency &amp; Threads </strong></h1>
+<ol>
+<li><strong>Q:</strong> Does MRI Ruby run threads in parallel?<br>
+    <strong>A:</strong> No, due to the GIL; concurrency is cooperative, but I/O can run in parallel.</li>
+<li><strong>Q:</strong> How to synchronize threads?<br>
+    <strong>A:</strong> Use Mutex.</li>
+<li><strong>Q:</strong> What’s the difference between a Fiber and a Thread?<br>
+    <strong>A:</strong> Fiber is cooperative, manually yielding; Thread is preemptive (subject to GIL in
+    MRI).</li>
+<li><strong>Q:</strong> How to schedule periodic tasks in Ruby?<br>
+    <strong>A:</strong> Use sleep in loops, or libraries like rufus-scheduler.</li>
+<li><strong>Q:</strong> How to pass data between threads?<br>
+    <strong>A:</strong> Use Queue or thread-safe structures.</li>
+</ol>
+<h1 id="file-io"><strong> File &amp; IO </strong></h1>
+<ol>
+<li><strong>Q:</strong> How do you read a file into a string?<br>
+    <strong>A:</strong> File.read("file.txt").</li>
+<li><strong>Q:</strong> How do you iterate over lines in a file?<br>
+    <strong>A:</strong> 
+    <code>File.foreach("file.txt") { |line| ... }</code></li>
+<li><strong>Q:</strong> How to write to a file?<br>
+    <strong>A:</strong> File.write("file.txt", "content").</li>
+<li><strong>Q:</strong> What’s the difference between IO.read and File.read?<br>
+    <strong>A:</strong> File is a subclass of IO specialized for file handling.</li>
+<li><strong>Q:</strong> How do you check if a file exists?<br>
+    <strong>A:</strong> File.exist?("path").</li>
+</ol>
+<h1 id="advanced-edge-cases"><strong> Advanced &amp; Edge Cases </strong></h1>
+<ol>
+<li><strong>Q:</strong> What happens if you call super without arguments?<br>
+    <strong>A:</strong> Passes all arguments received to the superclass method.</li>
+<li><strong>Q:</strong> What happens if you call super() with empty parentheses?<br>
+    <strong>A:</strong> Calls the superclass method with no arguments.</li>
+<li><strong>Q:</strong> What’s the difference between dup and clone?<br>
+    <strong>A:</strong> clone copies the frozen state and singleton methods; dup doesn’t.</li>
+<li><strong>Q:</strong> How do default hash values work?<br>
+    <strong>A:</strong> 
+    <code>Hash.new("default")</code> 
+    shares the same object; better: 
+    <code>Hash.new { |h, k|
+        h[k] = "default" }.</code></li>
+<li><strong>Q:</strong> How do ranges work in Ruby?<br>
+    <strong>A:</strong> .. is inclusive, ... is exclusive of the last element.</li>
+<li><strong>Q:</strong> How do you turn a range into an array?<br>
+    <strong>A:</strong> (1..5).to_a.</li>
+<li><strong>Q:</strong> How does case equality work?<br>
+    <strong>A:</strong> Uses the === operator, which classes/modules can override.</li>
+<li><strong>Q:</strong> How does === differ from ==?<br>
+    <strong>A:</strong> === is used in case statements for pattern matching semantics.</li>
+<li><strong>Q:</strong> What does tap do in Ruby?<br>
+    <strong>A:</strong> Yields the object to a block, then returns the object.</li>
+<li><strong>Q:</strong> What does then do in Ruby?<br>
+    <strong>A:</strong> Similar to tap but returns the block’s result instead of the object.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.expand", "navigation.sections", "navigation.tabs", "search.suggest", "search.highlight", "toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.50899def.min.js"></script>
+      
+    
+  </body>
+</html>

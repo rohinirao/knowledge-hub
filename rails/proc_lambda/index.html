@@ -1,0 +1,1748 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../nginx/">
+      
+      
+        <link rel="next" href="../query/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Proc and Lambda - Knowledge Hub</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-what-are-proc-lambda" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Knowledge Hub" class="md-header__button md-logo" aria-label="Knowledge Hub" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Knowledge Hub
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Proc and Lambda
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="green"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../ruby/basics/" class="md-tabs__link">
+          
+  
+  
+  Ruby
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../basics/" class="md-tabs__link">
+          
+  
+  
+  Rails
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../javascript/basics.md" class="md-tabs__link">
+          
+  
+  
+  JavaScript
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../html/basics.md" class="md-tabs__link">
+          
+  
+  
+  HTML
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../css/basics.md" class="md-tabs__link">
+          
+  
+  
+  CSS
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../cheatsheets/ruby_cheatsheet.md" class="md-tabs__link">
+          
+  
+  
+  Cheatsheets
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Knowledge Hub" class="md-nav__button md-logo" aria-label="Knowledge Hub" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Knowledge Hub
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Ruby
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Ruby
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/metaprogramming/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    MetaProgramming
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/blocks-procs-lambdas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Blocks-Procs-Lambdas
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/object-model-%26-Inheritance-chain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Object-Model-&-Inheritance-Chain
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/oop.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    OOP
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/gems.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Gems
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ruby/Q%26S/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Q&A
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Rails
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Rails
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cache/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Caching
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concerns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Concerns
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decorator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Decorators
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../enums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Enums
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../db_index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Database Indexes
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../joins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ActiveRecord JOINS
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nginx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    NGINX
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Proc and Lambda
+    
+  </span>
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../query/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ActiveRecord Query
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../server-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Web Servers
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    JavaScript
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            JavaScript
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../javascript/basics.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../javascript/advanced.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Advanced
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    HTML
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            HTML
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../html/basics.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    CSS
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            CSS
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../css/basics.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Basics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Cheatsheets
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Cheatsheets
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/ruby_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ruby
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/rails_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Rails
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/js_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    JavaScript
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cheatsheets/html_css_cheatsheet.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    HTML & CSS
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p>Great focus, Rohini 👍 — mastering <strong>Proc</strong> and <strong>Lambda</strong> will help you really understand Ruby’s flexibility with code-as-data.
+Let’s go <strong>step by step</strong> — from basics, quirks, to <strong>real-world use cases in Rails</strong>.</p>
+<hr />
+<h1 id="1-what-are-proc-lambda">🔹 1. What are Proc &amp; Lambda?</h1>
+<ul>
+<li>Both are <strong>callable objects</strong> (they store blocks of code).</li>
+<li>Both can be passed around, stored in variables, and executed later.</li>
+<li>Think of them as <strong>functions you can treat like data</strong>.</li>
+</ul>
+<pre><code class="language-ruby"># Proc
+my_proc = Proc.new { |name| &quot;Hello, #{name}&quot; }
+puts my_proc.call(&quot;Rohini&quot;)  # &quot;Hello, Rohini&quot;
+
+# Lambda
+my_lambda = -&gt;(name) { &quot;Hi, #{name}&quot; }
+puts my_lambda.call(&quot;Rohini&quot;)  # &quot;Hi, Rohini&quot;
+</code></pre>
+<hr />
+<h1 id="2-key-differences-between-proc-lambda">🔹 2. Key Differences Between Proc &amp; Lambda</h1>
+<h3 id="argument-handling">⚡ Argument handling</h3>
+<pre><code class="language-ruby">p = Proc.new { |x, y| &quot;x=#{x}, y=#{y}&quot; }
+l = -&gt;(x, y) { &quot;x=#{x}, y=#{y}&quot; }
+
+puts p.call(10)       # &quot;x=10, y=&quot;   (no error, missing arg becomes nil)
+puts l.call(10)       # ArgumentError: wrong number of arguments (given 1, expected 2)
+</code></pre>
+<p>✅ <strong>Lambda = strict</strong>, <strong>Proc = lenient</strong>.</p>
+<hr />
+<h3 id="return-behavior">⚡ Return behavior</h3>
+<pre><code class="language-ruby">def proc_example
+  p = Proc.new { return &quot;From Proc&quot; }
+  p.call
+  &quot;After Proc&quot;
+end
+
+def lambda_example
+  l = -&gt; { return &quot;From Lambda&quot; }
+  l.call
+  &quot;After Lambda&quot;
+end
+
+puts proc_example    # &quot;From Proc&quot; (exits entire method early)
+puts lambda_example  # &quot;After Lambda&quot; (returns only from lambda)
+</code></pre>
+<p>✅ <strong>Proc returns from the enclosing method</strong>.
+✅ <strong>Lambda returns from itself (like normal methods)</strong>.</p>
+<hr />
+<h1 id="3-real-world-scenarios">🔹 3. Real-World Scenarios</h1>
+<h3 id="scenario-1-passing-business-rules-strategy-pattern">✅ Scenario 1: Passing business rules (strategy pattern)</h3>
+<pre><code class="language-ruby"># Multiple discount strategies
+ten_percent = -&gt;(price) { price * 0.9 }
+flat_50     = -&gt;(price) { price - 50 }
+
+def checkout(price, discount)
+  discount.call(price)
+end
+
+puts checkout(500, ten_percent)  # 450.0
+puts checkout(500, flat_50)      # 450
+</code></pre>
+<p>➡️ In Rails, you can keep different pricing, tax, or discount strategies as lambdas.</p>
+<hr />
+<h3 id="scenario-2-reusable-validation-logic">✅ Scenario 2: Reusable validation logic</h3>
+<pre><code class="language-ruby">valid_email = -&gt;(email) { email =~ /\A[^@\s]+@[^@\s]+\z/ }
+
+puts valid_email.call(&quot;rohini@example.com&quot;)  # truthy
+puts valid_email.call(&quot;not-an-email&quot;)        # nil
+</code></pre>
+<p>➡️ Could be plugged into custom Rails validators.</p>
+<hr />
+<h3 id="scenario-3-dynamic-scopes-in-activerecord">✅ Scenario 3: Dynamic scopes in ActiveRecord</h3>
+<pre><code class="language-ruby"># app/models/user.rb
+class User &lt; ApplicationRecord
+  scope :active, -&gt; { where(active: true) }
+  scope :created_after, -&gt;(date) { where(&quot;created_at &gt; ?&quot;, date) }
+end
+
+User.active.created_after(Date.yesterday)
+</code></pre>
+<p>Here, Rails uses <strong>lambdas</strong> for scopes because they are strict with arguments and don’t accidentally capture unwanted state.</p>
+<hr />
+<h3 id="scenario-4-callbacks-in-rails">✅ Scenario 4: Callbacks in Rails</h3>
+<pre><code class="language-ruby">before_save -&gt;(record) { record.updated_at = Time.now }
+</code></pre>
+<p>➡️ Rails internally uses lambdas/procs for defining callbacks.</p>
+<hr />
+<h3 id="scenario-5-custom-iteration-logic">✅ Scenario 5: Custom Iteration Logic</h3>
+<pre><code class="language-ruby">def process_items(items, processor)
+  items.map { |item| processor.call(item) }
+end
+
+upcase_proc = Proc.new { |s| s.upcase }
+reverse_lambda = -&gt;(s) { s.reverse }
+
+puts process_items([&quot;a&quot;, &quot;b&quot;], upcase_proc)     # [&quot;A&quot;, &quot;B&quot;]
+puts process_items([&quot;abc&quot;, &quot;def&quot;], reverse_lambda) # [&quot;cba&quot;, &quot;fed&quot;]
+</code></pre>
+<hr />
+<h1 id="4-advanced-tricks">🔹 4. Advanced Tricks</h1>
+<h3 id="converting-between-block-proc">Converting between block ↔ Proc</h3>
+<pre><code class="language-ruby">def perform_twice
+  yield
+  yield
+end
+
+perform_twice { puts &quot;Hello&quot; }
+# &quot;Hello&quot;
+# &quot;Hello&quot;
+
+# Convert Proc into block using &amp;
+say_hi = Proc.new { puts &quot;Hi Rohini!&quot; }
+perform_twice(&amp;say_hi)
+</code></pre>
+<hr />
+<h3 id="storing-multiple-behaviors">Storing multiple behaviors</h3>
+<pre><code class="language-ruby">handlers = {
+  json: -&gt; { puts &quot;Render as JSON&quot; },
+  html: -&gt; { puts &quot;Render as HTML&quot; }
+}
+
+format = :json
+handlers[format].call   # &quot;Render as JSON&quot;
+</code></pre>
+<p>➡️ Useful in Rails controllers/services to dynamically choose rendering logic.</p>
+<hr />
+<h1 id="5-rules-of-thumb">🔹 5. Rules of Thumb</h1>
+<ul>
+<li>
+<p>Use <strong>Lambda</strong> when:
+  ✅ You want strict argument checking.
+  ✅ You need return to behave like normal functions.
+  ✅ Scopes, callbacks, short reusable logic.</p>
+</li>
+<li>
+<p>Use <strong>Proc</strong> when:
+  ✅ Argument count is flexible.
+  ✅ You want to “escape” from the enclosing method.
+  ✅ For simple reusable code snippets.</p>
+</li>
+</ul>
+<hr />
+<p>👉 Would you like me to also show you <strong>how Rails internally uses lambdas/procs</strong> (like in <code>validates</code>, <code>before_save</code>, and scopes), so you can see them in <em>real Rails code</em> instead of just plain Ruby examples?</p>
+<p>Perfect question, Rohini 🙌
+That <code>&amp;</code> operator is a <strong>magic bridge</strong> between <strong>Procs</strong> and <strong>blocks</strong>. Let’s break it down carefully.</p>
+<hr />
+<h1 id="the-example">🔹 The Example</h1>
+<pre><code class="language-ruby">def perform_twice
+  yield
+  yield
+end
+
+say_hi = Proc.new { puts &quot;Hi Rohini!&quot; }
+perform_twice(&amp;say_hi)
+</code></pre>
+<hr />
+<h1 id="step-1-understanding-perform_twice">🔹 Step 1: Understanding <code>perform_twice</code></h1>
+<pre><code class="language-ruby">def perform_twice
+  yield
+  yield
+end
+</code></pre>
+<ul>
+<li>This method <strong>expects a block</strong>.</li>
+<li>When you call <code>yield</code>, Ruby looks for a block passed to the method.</li>
+</ul>
+<p>Example without <code>Proc</code>:</p>
+<pre><code class="language-ruby">perform_twice { puts &quot;Hello!&quot; }
+# Hello!
+# Hello!
+</code></pre>
+<hr />
+<h1 id="step-2-a-proc-is-not-a-block-directly">🔹 Step 2: A Proc is NOT a Block (directly)</h1>
+<pre><code class="language-ruby">say_hi = Proc.new { puts &quot;Hi Rohini!&quot; }
+</code></pre>
+<p>Here, <code>say_hi</code> is an <strong>object</strong> (an instance of <code>Proc</code>).
+But <code>perform_twice</code> doesn’t take a <code>Proc</code> — it takes a <strong>block</strong>.</p>
+<hr />
+<h1 id="step-3-using-to-convert-proc-block">🔹 Step 3: Using <code>&amp;</code> to Convert Proc → Block</h1>
+<pre><code class="language-ruby">perform_twice(&amp;say_hi)
+</code></pre>
+<ul>
+<li>The <code>&amp;</code> tells Ruby:
+  👉 “Take this Proc object and turn it into a block for the method.”</li>
+</ul>
+<p>So Ruby internally does:</p>
+<ul>
+<li>Take <code>say_hi</code> (a Proc).</li>
+<li>Extract its code <code>{ puts "Hi Rohini!" }</code>.</li>
+<li>Pass it to <code>perform_twice</code> as if you had written:</li>
+</ul>
+<pre><code class="language-ruby">perform_twice { puts &quot;Hi Rohini!&quot; }
+</code></pre>
+<hr />
+<h1 id="step-4-why-does-it-work">🔹 Step 4: Why does it work?</h1>
+<p>Because in Ruby:</p>
+<ul>
+<li><strong>Proc = object that <em>contains</em> a block of code</strong>.</li>
+<li><strong>Block = anonymous chunk of code that methods can receive</strong>.</li>
+<li>
+<p>The <code>&amp;</code> operator is the <strong>adapter</strong>:</p>
+</li>
+<li>
+<p>When used in a method <strong>definition</strong> (<code>def foo(&amp;block)</code>), it turns a block → Proc.</p>
+</li>
+<li>When used in a <strong>call</strong> (<code>foo(&amp;my_proc)</code>), it turns a Proc → block.</li>
+</ul>
+<hr />
+<h1 id="step-5-seeing-both-conversions">🔹 Step 5: Seeing Both Conversions</h1>
+<h3 id="block-proc">Block → Proc</h3>
+<pre><code class="language-ruby">def capture_block(&amp;block)
+  block.call
+end
+
+capture_block { puts &quot;Captured!&quot; }
+# &quot;Captured!&quot;
+</code></pre>
+<p>Here, <code>&amp;block</code> converts the given block into a <code>Proc</code>.</p>
+<hr />
+<h3 id="proc-block">Proc → Block</h3>
+<pre><code class="language-ruby">say_hi = Proc.new { puts &quot;Hi again!&quot; }
+
+def perform_once
+  yield
+end
+
+perform_once(&amp;say_hi)  # Proc gets converted back into a block
+</code></pre>
+<hr />
+<h1 id="real-world-rails-use-case">🔹 Real-World Rails Use Case</h1>
+<p>Rails heavily uses this <code>&amp;</code> trick. For example:</p>
+<pre><code class="language-ruby">def run_task(&amp;block)
+  block.call(&quot;Started task&quot;)
+end
+
+logger = Proc.new { |msg| puts &quot;LOG: #{msg}&quot; }
+
+run_task(&amp;logger)
+# LOG: Started task
+</code></pre>
+<p>➡️ This is exactly how Rails lets you <strong>pass Procs/lambdas as callbacks, scopes, and validations</strong>.</p>
+<hr />
+<p>✅ In short:</p>
+<ul>
+<li><code>&amp;</code> <strong>unwraps a Proc into a block</strong> (when calling).</li>
+<li><code>&amp;</code> <strong>wraps a block into a Proc</strong> (when defining).</li>
+</ul>
+<hr />
+<p>Would you like me to show you <strong>how Rails uses <code>&amp;</code> specifically in <code>scope</code> and <code>before_action</code></strong> so you can connect this directly to Rails code you’ll see in projects?</p>
+<p>Perfect 🙌 — let’s dive into <strong>how Rails uses <code>&amp;</code> with procs/lambdas in real code</strong>.
+This will show you the connection between what we just discussed and actual Rails behavior.</p>
+<hr />
+<h1 id="1-rails-scopes-scope-name-">🔹 1. Rails <strong>Scopes</strong> (<code>scope :name, -&gt; { ... }</code>)</h1>
+<p>Example:</p>
+<pre><code class="language-ruby">class User &lt; ApplicationRecord
+  scope :active, -&gt; { where(active: true) }
+end
+
+User.active
+</code></pre>
+<h3 id="what-happens-internally">What happens internally?</h3>
+<ul>
+<li><code>scope</code> is just a method defined in <code>ActiveRecord::Base</code>.</li>
+<li>It looks like this (simplified):</li>
+</ul>
+<pre><code class="language-ruby">def scope(name, body)
+  define_singleton_method(name, &amp;body)
+end
+</code></pre>
+<p>👉 Here’s the magic: <code>&amp;body</code> converts the <code>lambda</code> into a <strong>block</strong> that <code>define_singleton_method</code> can use.</p>
+<p>So this:</p>
+<pre><code class="language-ruby">scope :active, -&gt; { where(active: true) }
+</code></pre>
+<p>is equivalent to:</p>
+<pre><code class="language-ruby">def self.active
+  where(active: true)
+end
+</code></pre>
+<p>➡️ That’s why you can call <code>User.active</code> like a method.</p>
+<hr />
+<h1 id="2-rails-callbacks-before_save-after_create-etc">🔹 2. Rails <strong>Callbacks</strong> (<code>before_save</code>, <code>after_create</code>, etc.)</h1>
+<p>Example:</p>
+<pre><code class="language-ruby">class User &lt; ApplicationRecord
+  before_save -&gt; { self.updated_at = Time.now }
+end
+</code></pre>
+<h3 id="what-happens-internally_1">What happens internally?</h3>
+<ul>
+<li><code>before_save</code> is defined in <code>ActiveRecord::Callbacks</code>.</li>
+<li>It stores callbacks as <strong>Procs/Lambdas</strong>.</li>
+<li>Later, when saving, Rails calls them with <code>instance_exec(&amp;callback)</code>.</li>
+</ul>
+<p>Simplified:</p>
+<pre><code class="language-ruby">def before_save(proc = nil, &amp;block)
+  set_callback(:save, :before, proc || block)
+end
+</code></pre>
+<p>So you can write:</p>
+<pre><code class="language-ruby">before_save -&gt; { puts &quot;Saving #{self.name}&quot; }
+</code></pre>
+<p>or</p>
+<pre><code class="language-ruby">before_save { puts &quot;Saving #{self.name}&quot; }
+</code></pre>
+<p>Both work, because Rails uses <code>&amp;</code> to <strong>normalize everything into a block/Proc</strong>.</p>
+<hr />
+<h1 id="3-rails-before_action-after_action-in-controllers">🔹 3. Rails <strong>before_action / after_action</strong> in Controllers</h1>
+<p>Example:</p>
+<pre><code class="language-ruby">class PostsController &lt; ApplicationController
+  before_action -&gt; { authenticate(:user) }
+end
+</code></pre>
+<p>Internally:</p>
+<pre><code class="language-ruby">def before_action(proc = nil, &amp;block)
+  set_callback(:process_action, :before, proc || block)
+end
+</code></pre>
+<p>➡️ Again, the <code>&amp;</code> lets Rails accept <strong>either a block or a Proc/lambda</strong>.</p>
+<hr />
+<h1 id="4-custom-example-to-see-it-clearly">🔹 4. Custom Example (to see it clearly)</h1>
+<pre><code class="language-ruby">class ApplicationController
+  def self.before_action(proc = nil, &amp;block)
+    @before_action = proc || block
+  end
+
+  def process
+    self.instance_eval(&amp;self.class.instance_variable_get(:@before_action))
+    puts &quot;Processing main action&quot;
+  end
+end
+
+class UsersController &lt; ApplicationController
+  before_action -&gt; { puts &quot;Check authentication&quot; }
+end
+
+UsersController.new.process
+# Output:
+# &quot;Check authentication&quot;
+# &quot;Processing main action&quot;
+</code></pre>
+<hr />
+<h1 id="key-takeaway">✅ Key Takeaway</h1>
+<ul>
+<li>
+<p>In <strong>Rails DSLs</strong> (<code>scope</code>, <code>before_save</code>, <code>before_action</code> etc.):</p>
+</li>
+<li>
+<p>You can pass either a block <strong>or</strong> a lambda/proc.</p>
+</li>
+<li>Internally, Rails uses the <code>&amp;</code> operator to <strong>convert between them</strong>.</li>
+<li>This gives developers flexibility.</li>
+</ul>
+<hr />
+<p>👉 Now, would you like me to show you a <strong>mini Rails-like DSL</strong> (just a few lines of Ruby) that implements <code>scope</code> and <code>before_action</code> from scratch so you can see the <code>&amp;</code> magic in action?</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.expand", "navigation.sections", "navigation.tabs", "search.suggest", "search.highlight", "toc.integrate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.50899def.min.js"></script>
+      
+    
+  </body>
+</html>
