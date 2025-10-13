@@ -33,16 +33,17 @@ nav:
       - Gems: ruby/gems.md
       - Q&A: ruby/Q&S.md
   - Rails:
-      - Active Record: rails/active_record.md
-      - Caching: rails/caching.md
-      - RSpec: rails/rspec.md
-      - Controllers: rails/controllers.md
-      - Models: rails/models.md
-      - Views: rails/views.md
-      - OOP in Rails: rails/oops_in_rails.md
-      - API: rails/api.md
-      - Action Cable: rails/action_cable.md
-      - Active Job & Background Jobs: rails/active_job.md
+      - Basics: rails/basics.md
+      - Caching: rails/cache.md
+      - Concerns: rails/concerns.md
+      - Decorators: rails/decorator.md
+      - Enums: rails/enums.md
+      - Database Indexes: rails/db_index.md
+      - ActiveRecord JOINS: rails/joins.md
+      - NGINX: rails/nginx.md
+      - Proc and Lambda: rails/proc_lambda.md
+      - ActiveRecord Query: rails/query.md
+      - Web Servers: rails/server-flow.md
   - JavaScript:
       - Basics: javascript/basics.md
       - Advanced: javascript/advanced.md
