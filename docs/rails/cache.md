@@ -1,4 +1,4 @@
-Great question, Rohini 🙌 — **caching** is one of the most powerful performance boosters in Rails, but it can feel a bit abstract at first. Let’s break it down step by step with **theory + simple code + real-world examples**.
+**Caching** is one of the most powerful performance boosters in Rails, but it can feel a bit abstract at first. Let’s break it down step by step with **theory + simple code + real-world examples**.
 
 ---
 
@@ -143,5 +143,3 @@ If a record changes, Rails automatically invalidates the old cache.
 * **Cache expiration** → Rails automatically busts caches when `updated_at` changes.
 
 ---
-
-👉 Would you like me to set up a **hands-on Rails example project** (like a blog with cached posts + comments) so you can actually run it and *see the cache in action*?

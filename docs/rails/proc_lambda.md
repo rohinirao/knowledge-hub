@@ -1,5 +1,4 @@
-Great focus, Rohini 👍 — mastering **Proc** and **Lambda** will help you really understand Ruby’s flexibility with code-as-data.
-Let’s go **step by step** — from basics, quirks, to **real-world use cases in Rails**.
+**Proc** and **Lambda** 
 
 ---
 
@@ -480,5 +479,3 @@ UsersController.new.process
   * This gives developers flexibility.
 
 ---
-
-👉 Now, would you like me to show you a **mini Rails-like DSL** (just a few lines of Ruby) that implements `scope` and `before_action` from scratch so you can see the `&` magic in action?

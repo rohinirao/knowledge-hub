@@ -1,5 +1,3 @@
-I'll explain database indexes and types in detail, focusing on Rails implementation with practical examples.
-
 ## What are Database Indexes?
 
 Database indexes are data structures that improve query performance by creating shortcuts to find data quickly, similar to an index in a book. Without indexes, the database must scan every row (full table scan) to find matching records.

@@ -1,5 +1,4 @@
-Perfect, Rohini 🙌 — I’ll walk you through each topic with **short code examples** + **theory explanation** so you can revise quickly.
-This will cover both **Ruby fundamentals** and **Rails backend essentials**.
+**Ruby fundamentals** and **Rails backend essentials**.
 
 ---
 
@@ -373,7 +372,3 @@ end
 ```
 
 ---
-
-✅ That’s the **core backend foundation in Ruby & Rails** — theory + practical code.
-
-Would you like me to make this into a **structured study guide/cheat sheet PDF** (like notes you can revise before interviews)?

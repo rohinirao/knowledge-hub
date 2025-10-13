@@ -1,4 +1,4 @@
-Got it, Rohini 🙌 — let’s go step by step into **Decorators in Rails** and specifically `delegate_all` (from the **Draper gem**, which is the most common way to use decorators in Rails).
+**Decorators in Rails** and specifically `delegate_all` (from the **Draper gem**, which is the most common way to use decorators in Rails).
 
 ---
 
@@ -449,5 +449,3 @@ Usage in view:
 * Draper adds **convenience** (like `delegate_all`, helper access, collection decorators), but not required.
 
 ---
-
-👉 Do you want me to show you how to extend this to **collections** (like decorating `@users` in an index view) without Draper? That’s where it usually gets tricky.

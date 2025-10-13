@@ -230,5 +230,3 @@ sudo systemctl reload nginx  # Apply changes
 | **Compression**    | Can GZIP responses for speed             |
 
 ---
-
-Would you like help writing a systemd service to manage Puma too? That way it starts automatically on boot and plays nicely with Linux.

@@ -1,4 +1,4 @@
-Great topic, Rohini 🙌 — **Rails Concerns** are super important when your models/controllers start getting big and messy.
+**Rails Concerns** are super important when your models/controllers start getting big and messy.
 
 Let’s break it down with **theory → syntax → real-world example**.
 
@@ -150,5 +150,3 @@ end
 * Great for **shared logic** (scopes, validations, callbacks, before\_actions).
 
 ---
-
-👉 Would you like me to show you **how concerns differ from service objects and decorators** (since sometimes people confuse them)?

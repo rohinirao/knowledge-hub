@@ -1,11 +1,3 @@
-Let’s break this down into:
-
-1. **What Enumerable is**
-2. **Key methods & differences**
-3. **When to use each (real-world suitability)**
-
----
-
 # 🔹 1. What is Enumerable?
 
 * **Enumerable** is a Ruby module that gives you tons of iteration helpers (`map`, `select`, `reduce`, etc.).
